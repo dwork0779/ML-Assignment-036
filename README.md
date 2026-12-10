@@ -1,4 +1,4 @@
-# NumPy and Pandas – Python Data Analysis
+# Student Performance In Exams 
 ## Objective
 
 The objective of this exercise is to gain practical experience in numerical computing, data manipulation, data cleaning, and exploratory data analysis using Python libraries.
